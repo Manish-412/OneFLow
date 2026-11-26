@@ -1,0 +1,37 @@
+✔ Timesheet API rejects -0.01 hours below the lower boundary (161.709708ms)
+✔ Timesheet API rejects 0 hours at the excluded lower boundary (2.028625ms)
+✔ Timesheet API accepts 0.01 hours at the smallest positive stored value (5.6425ms)
+✔ Timesheet API accepts 12 hours from the valid equivalence class (2.176166ms)
+✔ Timesheet API accepts 23.99 hours just below the upper boundary (1.531208ms)
+✔ Timesheet API accepts 24 hours at the included upper boundary (2.096417ms)
+✔ Timesheet API rejects 24.01 hours above the upper boundary (1.590708ms)
+✔ Timesheet API rejects a missing hours field (1.475834ms)
+✖ Timesheet API rejects an invalid calendar date with HTTP 400 (2.110167ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 8
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 231.544417
+
+✖ failing tests:
+
+test at testing/black-box/boundary.test.cjs:39:1
+✖ Timesheet API rejects an invalid calendar date with HTTP 400 (2.110167ms)
+  AssertionError [ERR_ASSERTION]: POST /api/timesheets
+  
+  500 !== 400
+  
+      at requestJson (/Users/manishshah/OneFlow/testing/support/isolated-backend.cjs:26:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async TestContext.<anonymous> (/Users/manishshah/OneFlow/testing/black-box/boundary.test.cjs:40:3)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 500,
+    expected: 400,
+    operator: 'strictEqual'
+  }

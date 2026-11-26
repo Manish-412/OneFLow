@@ -1,0 +1,45 @@
+✔ Dashboard stats execute all four queries and convert count strings to numbers (0.800833ms)
+✖ Dashboard stats preserve fractional hours from the sum query (0.34025ms)
+✔ Project task counts use the same project ID in both queries (0.098167ms)
+✔ Projects with counts return the rows from the aggregation query (0.06675ms)
+✔ getDashboardStats follows its error path when a query fails (0.076875ms)
+✔ getProjectTaskCounts follows its error path when a query fails (0.298541ms)
+✔ getProjectsWithTaskCounts follows its error path when a query fails (0.059459ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 46.065958
+ℹ start of coverage report
+ℹ ---------------------------------------------------------------------------
+ℹ file                       | line % | branch % | funcs % | uncovered lines
+ℹ ---------------------------------------------------------------------------
+ℹ server                     |        |          |         | 
+ℹ  src                       |        |          |         | 
+ℹ   controllers              |        |          |         | 
+ℹ    dashboard.controller.js | 100.00 |   100.00 |  100.00 | 
+ℹ ---------------------------------------------------------------------------
+ℹ all files                  | 100.00 |   100.00 |  100.00 | 
+ℹ ---------------------------------------------------------------------------
+ℹ end of coverage report
+
+✖ failing tests:
+
+test at testing/white-box/dashboard.test.cjs:31:1
+✖ Dashboard stats preserve fractional hours from the sum query (0.34025ms)
+  AssertionError [ERR_ASSERTION]: Dashboard reported 2 hours for a 2.50-hour total
+  
+  2 !== 2.5
+  
+      at TestContext.<anonymous> (/Users/manishshah/OneFlow/testing/white-box/dashboard.test.cjs:35:10)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 2,
+    expected: 2.5,
+    operator: 'strictEqual'
+  }

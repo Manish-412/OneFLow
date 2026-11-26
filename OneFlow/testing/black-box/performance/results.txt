@@ -1,0 +1,12 @@
+✔ Project list serves 40 concurrent-batch reads within the local latency budget (196.007792ms)
+ℹ /projects | 40 requests | 5 at a time | p50 1.82 ms | p95 7.78 ms | max 7.97 ms
+✔ Dashboard totals serve 40 concurrent-batch reads within the local latency budget (30.723917ms)
+ℹ /dashboard/stats | 40 requests | 5 at a time | p50 1.79 ms | p95 5.48 ms | max 6.50 ms
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 270.674708
